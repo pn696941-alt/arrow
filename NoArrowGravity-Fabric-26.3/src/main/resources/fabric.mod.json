@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "no_arrow_gravity",
+  "version": "${version}",
+  "name": "No Arrow Gravity",
+  "description": "Disables gravity for arrow entities so they travel in a straight line.",
+  "environment": "*",
+  "mixins": [
+    "no_arrow_gravity.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  }
+}
